@@ -1,6 +1,6 @@
 {
-    "accuracy_test": 0.9333333333333333,
-    "n_estimators": 100,
+    "accuracy_test": 0.9666666666666667,
+    "n_estimators": 400,
     "max_depth": 5,
     "test_size": 0.2,
     "random_state": 42

@@ -25,7 +25,7 @@ stages:
       size: 12288
     - path: params.yaml
       hash: md5
-      md5: 06da1dcca63b3b0d6c117e15b22206ea
+      md5: fcb2c6c0f4f6dc9c8b4fcb17b36f0d75
       size: 272
     - path: src/train.py
       hash: md5
@@ -34,16 +34,16 @@ stages:
     outs:
     - path: metrics/feature_importances.json
       hash: md5
-      md5: 41080c2a5b018f5cc715586010e44dbe
-      size: 380
+      md5: 38e6eb1547b5ff9cf74e814ec1017ab5
+      size: 381
     - path: metrics/train_metrics.json
       hash: md5
-      md5: 5935c2f6eb7dd42df307a7fe4ce9d61f
+      md5: a01ac792f7c59d2fbc1079007aee6d57
       size: 134
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: cc2105453f0ce1802fea95f0001bc50f
+      size: 647761
   evaluate:
     cmd: python src/evaluate.py
     deps:
@@ -53,8 +53,8 @@ stages:
       size: 12288
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: cc2105453f0ce1802fea95f0001bc50f
+      size: 647761
     - path: src/evaluate.py
       hash: md5
       md5: e11884d89da6c60134cbf893ef3f979a
@@ -62,23 +62,23 @@ stages:
     outs:
     - path: metrics/class_metrics.json
       hash: md5
-      md5: 1aa386f19857eb315365f84de06014e1
-      size: 383
+      md5: 0746c77836771789c70990b5f8f3f8c2
+      size: 421
     - path: metrics/eval_metrics.json
       hash: md5
-      md5: 8804fc78d9d757831fe24f77cb4b1188
+      md5: 1b4c2277623a94909b75d2119db5df27
       size: 68
   deploy:
     cmd: python scripts/deploy.py
     deps:
     - path: metrics/eval_metrics.json
       hash: md5
-      md5: 8804fc78d9d757831fe24f77cb4b1188
+      md5: 1b4c2277623a94909b75d2119db5df27
       size: 68
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: cc2105453f0ce1802fea95f0001bc50f
+      size: 647761
     - path: scripts/deploy.py
       hash: md5
       md5: b0a9f040e3f1413f473c179740fa140b
@@ -86,9 +86,9 @@ stages:
     outs:
     - path: metrics/best_metrics.json
       hash: md5
-      md5: d198f50f5fd914a29c9c92995b8384ba
+      md5: 91257aa065c89020e62b668cc1179670
       size: 157
     - path: models/production_model.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: cc2105453f0ce1802fea95f0001bc50f
+      size: 647761
