@@ -25,7 +25,7 @@ stages:
       size: 12288
     - path: params.yaml
       hash: md5
-      md5: 06da1dcca63b3b0d6c117e15b22206ea
+      md5: 59c41da5f4b2e463fff2801864185f07
       size: 272
     - path: src/train.py
       hash: md5
@@ -34,16 +34,16 @@ stages:
     outs:
     - path: metrics/feature_importances.json
       hash: md5
-      md5: 41080c2a5b018f5cc715586010e44dbe
+      md5: ae4b56dd8c62169234960efe055cd4cf
       size: 380
     - path: metrics/train_metrics.json
       hash: md5
-      md5: 5935c2f6eb7dd42df307a7fe4ce9d61f
+      md5: d155778a36d687694921b9abca054e8f
       size: 134
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: fe1e2a74bb6441d7fcd45a9e82dc30f0
+      size: 488337
   evaluate:
     cmd: python src/evaluate.py
     deps:
@@ -53,8 +53,8 @@ stages:
       size: 12288
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: fe1e2a74bb6441d7fcd45a9e82dc30f0
+      size: 488337
     - path: src/evaluate.py
       hash: md5
       md5: e11884d89da6c60134cbf893ef3f979a
@@ -77,8 +77,8 @@ stages:
       size: 68
     - path: models/random_forest.pkl
       hash: md5
-      md5: 4a31111931b085f0723924e7b24dd796
-      size: 163505
+      md5: fe1e2a74bb6441d7fcd45a9e82dc30f0
+      size: 488337
     - path: scripts/deploy.py
       hash: md5
       md5: b0a9f040e3f1413f473c179740fa140b
